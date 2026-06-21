@@ -6,6 +6,8 @@ TagManager:
   tags:
   - CheckPoint
   - WinCheck
+  - Traps
+  - Coin
   layers:
   - Default
   - TransparentFX
@@ -42,6 +44,18 @@ TagManager:
   m_SortingLayers:
   - name: Default
     uniqueID: 0
+    locked: 0
+  - name: Background
+    uniqueID: 1080716211
+    locked: 0
+  - name: Traps
+    uniqueID: 3137145553
+    locked: 0
+  - name: Maps
+    uniqueID: 4057454789
+    locked: 0
+  - name: UI
+    uniqueID: 3552926645
     locked: 0
   m_RenderingLayers:
   - Default
